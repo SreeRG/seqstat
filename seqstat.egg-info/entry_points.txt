@@ -1,0 +1,2 @@
+[console_scripts]
+seqstat = seqstat.cli:main

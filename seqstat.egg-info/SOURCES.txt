@@ -1,0 +1,9 @@
+pyproject.toml
+seqstat/_init_.py
+seqstat/cli.py
+seqstat.egg-info/PKG-INFO
+seqstat.egg-info/SOURCES.txt
+seqstat.egg-info/dependency_links.txt
+seqstat.egg-info/entry_points.txt
+seqstat.egg-info/top_level.txt
+tests/test_seqstat.py
